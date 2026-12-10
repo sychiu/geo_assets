@@ -229,7 +229,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-color": "#cce5a6",
-        "fill-opacity": 0.6
+        "fill-opacity": 0.5
       }
     },
     {
@@ -336,7 +336,7 @@
       "filter": ["all", ["in", "class", "track"], ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#fbd9d9",
+        "fill-color": "#f9dddd",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -397,7 +397,7 @@
         "visibility": "visible"
       },
       "paint": {
-        "line-color": "#d1e5f1",
+        "line-color": "#cce1ef",
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0, 8.5, 1],
         "line-width": [
           "interpolate",
@@ -454,7 +454,7 @@
       "filter": ["all", ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#c0ddf1",
+        "fill-color": "#cce1ef",
         "fill-antialias": true,
         "fill-translate-anchor": "viewport",
         "fill-opacity": 1,

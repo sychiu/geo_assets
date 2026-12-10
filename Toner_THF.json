@@ -139,7 +139,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-opacity": 1,
-        "fill-color": "#e2f1d0"
+        "fill-color": "#dbeac9"
       }
     },
     {
@@ -180,7 +180,7 @@
           8
         ]
       ],
-      "layout": {"visibility": "visible"},
+      "layout": {"visibility": "none"},
       "paint": {
         "fill-antialias": false,
         "fill-pattern": ["step", ["zoom"], "halftone-2", 12, "sy:grass"],
@@ -228,8 +228,8 @@
       "layout": {"visibility": "visible"},
       "paint": {
         "fill-antialias": true,
-        "fill-color": "#d0e9a9",
-        "fill-opacity": 0.5
+        "fill-color": "#cce5a6",
+        "fill-opacity": 0.6
       }
     },
     {
@@ -321,7 +321,7 @@
       "filter": ["all", ["in", "class", "pitch"], ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#d6efe3",
+        "fill-color": "#d3f1e2",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -336,7 +336,7 @@
       "filter": ["all", ["in", "class", "track"], ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#fbdbdb",
+        "fill-color": "#fbd9d9",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -433,7 +433,7 @@
           14.75,
           0.1,
           15.25,
-          0.15
+          0.1
         ]
       }
     },
@@ -454,7 +454,7 @@
       "filter": ["all", ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#cfe5ef",
+        "fill-color": "#c0ddf1",
         "fill-antialias": true,
         "fill-translate-anchor": "viewport",
         "fill-opacity": 1,

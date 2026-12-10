@@ -443,11 +443,7 @@
       "source": "stamen-omt",
       "source-layer": "water",
       "layout": {"visibility": "visible"},
-      "paint": {
-        "fill-color": "#becbce",
-        "fill-antialias": true,
-        "fill-layer-blend": "normal"
-      }
+      "paint": {"fill-color": "#becbce", "fill-antialias": true}
     },
     {
       "id": "water_shadow",

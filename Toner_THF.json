@@ -36,7 +36,7 @@
       "id": "land",
       "type": "background",
       "layout": {"visibility": "visible"},
-      "paint": {"background-color": "rgba(255, 254, 252, 1)"}
+      "paint": {"background-color": "rgba(255, 255, 255, 1)"}
     },
     {
       "id": "national-park",
@@ -139,7 +139,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-opacity": 1,
-        "fill-color": "#dbeac9"
+        "fill-color": "#d4e6c5"
       }
     },
     {
@@ -228,7 +228,7 @@
       "layout": {"visibility": "visible"},
       "paint": {
         "fill-antialias": true,
-        "fill-color": "#cce5a6",
+        "fill-color": "#c2d79a",
         "fill-opacity": 0.5
       }
     },

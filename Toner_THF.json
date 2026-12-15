@@ -1137,10 +1137,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -1789,10 +1789,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -1830,10 +1830,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -1871,10 +1871,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-opacity": ["step", ["zoom"], 0, 14, 1],
         "line-width": [
@@ -1913,10 +1913,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-opacity": ["step", ["zoom"], 0, 14, 1],
         "line-width": [
@@ -2020,10 +2020,10 @@
           ],
           12,
           "hsl(0, 0%, 70%)",
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -2093,10 +2093,10 @@
             "hsl(0, 0%, 70%)",
             "hsl(0, 0%, 70%)"
           ],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-opacity": ["step", ["zoom"], 0, 4.5, 1],
         "line-width": [
@@ -2748,10 +2748,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -2784,10 +2784,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-opacity": ["step", ["zoom"], 0, 14, 1],
         "line-width": [
@@ -2859,10 +2859,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -2897,10 +2897,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -3023,10 +3023,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",
@@ -3061,10 +3061,10 @@
           "interpolate",
           ["linear"],
           ["zoom"],
-          14,
+          14.95,
           "hsl(0, 0%, 70%)",
           15,
-          "hsl(0, 0%, 60%)"
+          "hsl(220, 4%, 60%)"
         ],
         "line-width": [
           "interpolate",

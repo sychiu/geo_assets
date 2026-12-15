@@ -139,7 +139,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-opacity": 1,
-        "fill-color": "#d4e6c5"
+        "fill-color": "#d0e6bd"
       }
     },
     {
@@ -229,7 +229,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-color": "#c2d79a",
-        "fill-opacity": 0.5
+        "fill-opacity": 0.6
       }
     },
     {
@@ -321,7 +321,7 @@
       "filter": ["all", ["in", "class", "pitch"], ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#d3f1e2",
+        "fill-color": "#c8e4d6",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -355,7 +355,7 @@
       ],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#fdf3d4",
+        "fill-color": "#f5ebce",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -397,7 +397,7 @@
         "visibility": "visible"
       },
       "paint": {
-        "line-color": "#cce1ef",
+        "line-color": "#c4dcec",
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0, 8.5, 1],
         "line-width": [
           "interpolate",
@@ -454,7 +454,7 @@
       "filter": ["all", ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#cce1ef",
+        "fill-color": "#c4dcec",
         "fill-antialias": true,
         "fill-translate-anchor": "viewport",
         "fill-opacity": 1,

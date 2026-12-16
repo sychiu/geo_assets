@@ -139,7 +139,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-opacity": 1,
-        "fill-color": "#d0e6bd"
+        "fill-color": "#d4e6c5"
       }
     },
     {
@@ -229,7 +229,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-color": "#c2d79a",
-        "fill-opacity": 0.6
+        "fill-opacity": 0.5
       }
     },
     {
@@ -321,7 +321,7 @@
       "filter": ["all", ["in", "class", "pitch"], ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#c8e4d6",
+        "fill-color": "#d3f1e2",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -355,7 +355,7 @@
       ],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#f5ebce",
+        "fill-color": "#fdf3d4",
         "fill-opacity": 1,
         "fill-antialias": true
       }
@@ -397,7 +397,7 @@
         "visibility": "visible"
       },
       "paint": {
-        "line-color": "#c4dcec",
+        "line-color": "#cce1ef",
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0, 8.5, 1],
         "line-width": [
           "interpolate",
@@ -454,7 +454,7 @@
       "filter": ["all", ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#c4dcec",
+        "fill-color": "#cce1ef",
         "fill-antialias": true,
         "fill-translate-anchor": "viewport",
         "fill-opacity": 1,
@@ -2011,13 +2011,7 @@
           ["linear"],
           ["zoom"],
           11.999999,
-          [
-            "match",
-            ["get", "class"],
-            "primary",
-            "hsl(0, 0%, 80%)",
-            "hsl(0, 0%, 80%)"
-          ],
+          "hsl(0, 0%, 80%)",
           12,
           "hsl(0, 0%, 70%)",
           14.95,
@@ -2086,13 +2080,7 @@
           5.499999,
           "hsl(0, 0%, 93%)",
           5.5,
-          [
-            "match",
-            ["get", "class"],
-            ["motorway", "trunk"],
-            "hsl(0, 0%, 70%)",
-            "hsl(0, 0%, 70%)"
-          ],
+          "hsl(0, 0%, 70%)",
           14.95,
           "hsl(0, 0%, 70%)",
           15,

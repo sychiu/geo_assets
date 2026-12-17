@@ -397,7 +397,7 @@
         "visibility": "visible"
       },
       "paint": {
-        "line-color": "#8BD6F5",
+        "line-color": "#a8d3ec",
         "line-opacity": ["interpolate", ["linear"], ["zoom"], 8, 0, 8.5, 1],
         "line-width": [
           "interpolate",
@@ -454,7 +454,7 @@
       "filter": ["all", ["==", "$type", "Polygon"]],
       "layout": {"visibility": "visible"},
       "paint": {
-        "fill-color": "#8BD6F5",
+        "fill-color": "#a8d3ec",
         "fill-antialias": true,
         "fill-translate-anchor": "viewport",
         "fill-opacity": 1,

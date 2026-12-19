@@ -1329,10 +1329,10 @@
       "layout": {
         "line-cap": "round",
         "line-join": ["step", ["zoom"], "miter", 14, "round"],
-        "visibility": "none"
+        "visibility": "visible"
       },
       "paint": {
-        "line-color": "rgb(243, 243, 244)",
+        "line-color": "#e4e4e4",
         "line-dasharray": [10, 0],
         "line-width": [
           "interpolate",

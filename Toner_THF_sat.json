@@ -139,7 +139,7 @@
       "paint": {
         "fill-antialias": true,
         "fill-opacity": 1,
-        "fill-color": "#B4E685"
+        "fill-color": "#bbe295"
       }
     },
     {
@@ -228,7 +228,7 @@
       "layout": {"visibility": "visible"},
       "paint": {
         "fill-antialias": true,
-        "fill-color": "#B7E88D",
+        "fill-color": "#b1df89",
         "fill-opacity": 0.7
       }
     },
@@ -1307,10 +1307,10 @@
       "layout": {
         "line-cap": "round",
         "line-join": ["step", ["zoom"], "miter", 14, "round"],
-        "visibility": "none"
+        "visibility": "visible"
       },
       "paint": {
-        "line-color": "rgb(243, 243, 244)",
+        "line-color": "#e4e4e4",
         "line-dasharray": [10, 0],
         "line-width": [
           "interpolate",
